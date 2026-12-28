@@ -64,7 +64,7 @@ src/
 │   ├── Pointer.jsx      # Collider that follows the cursor
 │   └── Title.jsx        # 3D title
 └── hooks/
-    └── useRandomMovement.jsx  # Random wandering of rigid bodies
+    └── useRandomMovement.js   # Random wandering of rigid bodies
 public/                  # Textures, font and icons
 ```
 

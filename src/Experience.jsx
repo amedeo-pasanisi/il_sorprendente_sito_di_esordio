@@ -8,11 +8,11 @@ import Title from './components/Title'
 
 const Experience = () => {
     const [isPointerMoved, setIsPointerMoved] = useState(false)
-    const handlePointerMoved = () => {
-        setIsPointerMoved(true)
-        document.removeEventListener('pointermove', handlePointerMoved)
-    }
     useEffect(() => {
+        const handlePointerMoved = () => {
+            setIsPointerMoved(true)
+            document.removeEventListener('pointermove', handlePointerMoved)
+        }
         document.addEventListener('pointermove', handlePointerMoved)
         document.addEventListener('pointerenter', () => setIsPointerMoved(true))
         document.addEventListener('pointerleave', () => setIsPointerMoved(false))

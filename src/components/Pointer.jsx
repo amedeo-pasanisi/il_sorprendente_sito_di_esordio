@@ -1,10 +1,11 @@
-import { useRef } from 'react'
+import { useMemo, useRef } from 'react'
 import * as THREE from 'three'
 import { useFrame } from '@react-three/fiber'
 import { BallCollider, RigidBody } from '@react-three/rapier'
 
-const Pointer = ({ vec = new THREE.Vector3() }) => {
+const Pointer = () => {
     const pointerRef = useRef()
+    const vec = useMemo(() => new THREE.Vector3(), [])
     useFrame(({ pointer, viewport }) => {
         if (pointerRef.current) {
             pointerRef.current.setNextKinematicTranslation(
